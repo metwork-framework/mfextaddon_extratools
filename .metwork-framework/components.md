@@ -3,10 +3,11 @@
 | [argon2-cffi-bindings](https://github.com/hynek/argon2-cffi-bindings) | 21.2.0 | python3_extratools |
 | [argon2-cffi](https://pypi.org/project/argon2-cffi) | 23.1.0 | python3_extratools |
 | [asgiref](https://github.com/django/asgiref/) | 3.8.1 | python3_extratools |
+| [aspose_slides](https://products.aspose.com/slides/python-net/) | 26.11.0 | python3_extratools |
 | [async-lru](https://github.com/aio-libs/async-lru) | 2.0.5 | python3_extratools |
 | [bleach](https://github.com/mozilla/bleach) | 6.4.0 | python3_extratools |
 | [cairocffi](https://pypi.org/project/cairocffi) | 1.7.1 | python3_extratools |
-| [CairoSVG](https://courtbouillon.org/cairosvg) | 2.9.0 | python3_extratools |
+| [CairoSVG](https://courtbouillon.org/cairosvg) | 2.9.1 | python3_extratools |
 | [comm](https://github.com/ipython/comm) | 0.2.2 | python3_extratools |
 | [cssselect2](https://doc.courtbouillon.org/cssselect2/) | 0.9.0 | python3_extratools |
 | [debugpy](https://aka.ms/debugpy) | 1.8.14 | python3_extratools |
@@ -29,34 +30,35 @@
 | [jupyter-events](http://jupyter.org) | 0.12.0 | python3_extratools |
 | [jupyter-lsp](https://pypi.org/project/jupyter-lsp) | 2.2.5 | python3_extratools |
 | [jupyter](https://jupyter.org) | 1.1.1 | python3_extratools |
+| [jupyter_builder](https://jupyter.org) | 1.2.3 | python3_extratools |
 | [jupyter_client](https://jupyter.org) | 8.6.3 | python3_extratools |
 | [jupyter_core](https://jupyter.org) | 5.7.2 | python3_extratools |
 | [jupyter_server](https://jupyter-server.readthedocs.io) | 2.20.0 | python3_extratools |
 | [jupyter_server_proxy](https://pypi.org/project/jupyter_server_proxy) | 4.4.0 | python3_extratools |
 | [jupyter_server_terminals](https://jupyter.org) | 0.5.3 | python3_extratools |
-| [jupyterlab](https://jupyter.org) | 4.5.10 | python3_extratools |
+| [jupyterlab](https://jupyter.org) | 4.6.4 | python3_extratools |
 | [jupyterlab_pygments](https://github.com/jupyterlab/jupyterlab_pygments) | 0.3.0 | python3_extratools |
 | [jupyterlab_server](https://jupyterlab-server.readthedocs.io) | 2.28.0 | python3_extratools |
 | [jupyterlab_widgets](https://github.com/jupyter-widgets/ipywidgets) | 3.0.15 | python3_extratools |
 | [linkify-it-py](https://github.com/tsutsu3/linkify-it-py) | 2.0.3 | python3_extratools |
 | [mdit-py-plugins](https://github.com/executablebooks/mdit-py-plugins) | 0.4.2 | python3_extratools |
-| [mistune](https://pypi.org/project/mistune) | 3.3.3 | python3_extratools |
+| [mistune](https://pypi.org/project/mistune) | 3.4.0 | python3_extratools |
 | [nbclassic](https://github.com/jupyter/nbclassic) | 1.3.1 | python3_extratools |
 | [nbclient](https://jupyter.org) | 0.10.2 | python3_extratools |
-| [nbconvert](https://jupyter.org) | 7.17.1 | python3_extratools |
+| [nbconvert](https://jupyter.org) | 7.17.2 | python3_extratools |
 | [nbformat](https://jupyter.org) | 5.10.4 | python3_extratools |
 | [nest_asyncio](https://github.com/erdewit/nest_asyncio) | 1.6.0 | python3_extratools |
 | [niquests](https://pypi.org/project/niquests) | 3.21.0 | python3_extratools |
-| [notebook](https://github.com/jupyter/notebook) | 7.5.6 | python3_extratools |
+| [notebook](https://github.com/jupyter/notebook) | 7.6.3 | python3_extratools |
 | [notebook_shim](https://pypi.org/project/notebook_shim) | 0.2.4 | python3_extratools |
 | [odswriter](https://github.com/mmulqueen/odswriter) | 0.4.0 | python3_extratools |
 | [openpyxl](https://openpyxl.readthedocs.io) | 3.1.5 | python3_extratools |
-| [opentelemetry-api](https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api) | 1.42.1 | python3_extratools |
+| [opentelemetry-api](https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api) | 1.45.2 | python3_extratools |
 | [overrides](https://github.com/mkorpela/overrides) | 7.7.0 | python3_extratools |
 | [pandocfilters](http://github.com/jgm/pandocfilters) | 1.5.1 | python3_extratools |
 | [prometheus_client](https://github.com/prometheus/client_python) | 0.21.1 | python3_extratools |
 | [pycairo](https://pycairo.readthedocs.io) | 1.29.0 | python3_extratools |
-| [pypdf](https://pypi.org/project/pypdf) | 6.16.2 | python3_extratools |
+| [pypdf](https://pypi.org/project/pypdf) | 6.21.4 | python3_extratools |
 | [python-json-logger](https://nhairs.github.io/python-json-logger) | 3.3.0 | python3_extratools |
 | [python-lsp-jsonrpc](https://github.com/python-lsp/python-lsp-jsonrpc) | 1.1.2 | python3_extratools |
 | [python-lsp-server](https://github.com/python-lsp/python-lsp-server) | 1.12.2 | python3_extratools |
@@ -73,7 +75,7 @@
 | [Send2Trash](https://github.com/arsenetar/send2trash) | 1.8.3 | python3_extratools |
 | [simpervisor](https://pypi.org/project/simpervisor) | 1.0.0 | python3_extratools |
 | [starlette](https://github.com/Kludex/starlette) | 1.3.1 | python3_extratools |
-| [svglib](https://github.com/deeplook/svglib) | 1.6.0 | python3_extratools |
+| [svglib](https://github.com/deeplook/svglib) | 2.4.0 | python3_extratools |
 | [tenacity](https://github.com/jd/tenacity) | 9.1.2 | python3_extratools |
 | [terminado](https://github.com/jupyter/terminado) | 0.18.1 | python3_extratools |
 | [tinycss2](https://www.courtbouillon.org/tinycss2) | 1.4.0 | python3_extratools |
@@ -91,4 +93,4 @@
 | [widgetsnbextension](http://jupyter.org) | 4.0.14 | python3_extratools |
 | [xlsxwriter](https://github.com/jmcnamara/XlsxWriter) | 3.2.5 | python3_extratools |
 
-*(90 components)*
+*(92 components)*
