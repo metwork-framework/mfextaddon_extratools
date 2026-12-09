@@ -68,6 +68,7 @@ import reportlab
 import rfc3339_validator
 import rfc3986_validator
 import rlPyCairo
+import sass
 import send2trash
 import shiny
 import shinychat
