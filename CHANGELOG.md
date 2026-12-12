@@ -12,5 +12,6 @@
 - bump mistune from 3.3.3 to 3.4.0 (fix high CVE-2026-97698/97699) (#203)
 - bump aspose_slides from 26.8.0 to 26.11.0 (compat. Python 3.15)
 - bump shiny from 1.7.0 to 1.9.0 and shinychat from 0.6.1 to 0.7.2
+- bump datagouv-client from 0.5.0 to 0.6.0 (compat. Python 3.15) (#211)
 
 
