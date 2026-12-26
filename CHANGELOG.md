@@ -13,5 +13,8 @@
 - bump aspose_slides from 26.8.0 to 26.11.0 (compat. Python 3.15)
 - bump shiny from 1.7.0 to 1.9.0 and shinychat from 0.6.1 to 0.7.2
 - bump datagouv-client from 0.5.0 to 0.6.0 (compat. Python 3.15) (#211)
+- bump jupyterlab to 4.7.0 and notebook to 7.7.0
+- bump svglib from 2.4.0 to 2.6.0 (fix high CVE-2026-137952)
+- bump pypdf from 6.21.4 to 7.2.0 (fix high CVE-2026-150312) (#220)
 
 
